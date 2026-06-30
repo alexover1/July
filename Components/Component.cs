@@ -22,9 +22,9 @@ public abstract class Component : TagHelper
 	public IHtmlContent ChildContent { get; set; } = null!;
 
 	// Defines where to look for the view.
-	// Default convention looks in the standard Shared folder: ~/Views/Shared/Components/{ClassName}.cshtml
+	// Default convention looks in the standard Shared folder: ~/{ClassName}.cshtml
 	// Override this property in derived classes if you want a custom path.
-	protected virtual string ViewName => $"Components/{GetType().Name}";
+	protected virtual string ViewName => $"~/{GetType().Name}.cshtml";
 
 	public override async Task ProcessAsync(TagHelperContext context, TagHelperOutput output)
 	{
