@@ -1,0 +1,9 @@
+@model July.Components.AlertBox
+
+<div class="alert alert-@Model.Type">
+    @if (!string.IsNullOrEmpty(Model.Title))
+    {
+        <h4 class="alert-heading">@Model.Title</h4>
+    }
+    <div class="alert-body">@Model.ChildContent</div>
+</div>

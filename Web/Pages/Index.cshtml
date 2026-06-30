@@ -1,0 +1,16 @@
+@page
+@model July.Web.Pages.IndexModel
+@{
+    ViewData["Title"] = "July";
+    Layout = "_Layout";
+}
+
+<h1>July</h1>
+
+<p hx-get="/Index?handler=Clock" hx-trigger="load, every 1s" hx-target="#clock" hx-swap="innerHTML">
+    The current time is <span id="clock"></span>
+</p>
+
+<alert-box type="success" title="Payment processed">
+    Thank you for your order!
+</alert-box>
